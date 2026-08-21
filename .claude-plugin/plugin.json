@@ -1,0 +1,19 @@
+{
+  "name": "echoes-ai",
+  "description": "Query your Echoes customer-feedback workspace from Claude Code.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Echoes",
+    "url": "https://echoes.io"
+  },
+  "homepage": "https://github.com/echoes-ai/skills",
+  "repository": "https://github.com/echoes-ai/skills",
+  "license": "MIT",
+  "keywords": [
+    "echoes",
+    "customer-feedback",
+    "voice-of-customer",
+    "mcp",
+    "research"
+  ]
+}

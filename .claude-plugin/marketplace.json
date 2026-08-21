@@ -1,0 +1,15 @@
+{
+  "name": "echoes-ai",
+  "description": "Skills and MCP config that connect Claude Code to your Echoes customer-feedback workspace.",
+  "owner": {
+    "name": "Echoes",
+    "url": "https://echoes.io"
+  },
+  "plugins": [
+    {
+      "name": "echoes-ai",
+      "source": "./",
+      "description": "Query your Echoes customer-feedback workspace from Claude Code."
+    }
+  ]
+}
